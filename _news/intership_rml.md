@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Starting research intern in **Robotics & Mobility Lab**
+Started a research internship at the **Robotics & Mobility Lab**

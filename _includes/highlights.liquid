@@ -1,0 +1,28 @@
+<!-- Uses the publication row styles so both lists line up. -->
+<div class="publications highlights">
+  <ol class="bibliography">
+    {% for item in page.highlights %}
+      <li>
+        <div class="publication-entry">
+          <div class="publication-venue">
+            {{ item.label }}
+            {% if item.note %}
+              <span class="publication-note">{{ item.note }}</span>
+            {% endif %}
+          </div>
+          <div class="publication-heading">
+            <div class="title">{{ item.title }}</div>
+            <div class="title-links">
+              {% for link in item.links %}
+                <a href="{{ link.url | relative_url }}" class="btn z-depth-0" role="button"
+                  ><i class="{{ link.icon }}" aria-hidden="true"></i>{{ link.name }}</a
+                >
+              {% endfor %}
+            </div>
+          </div>
+          <div class="highlight-description">{{ item.description }}</div>
+        </div>
+      </li>
+    {% endfor %}
+  </ol>
+</div>

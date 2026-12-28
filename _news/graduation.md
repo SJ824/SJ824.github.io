@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-**Undergraduate graduation(Early Graduation(by one year)**)
+**Graduated from UNIST** one year early

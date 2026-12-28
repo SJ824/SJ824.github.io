@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-🎉 IEEE SMC 2026 **Student and Young Professional Travel Grant** has been accepted.
+🎉 Received the IEEE SMC 2026 **Student and Young Professional Travel Grant**

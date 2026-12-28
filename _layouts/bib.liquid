@@ -3,16 +3,30 @@
 <div class="row">
   <!-- Entry bib key -->
   <div id="{{ entry.key }}" class="col-sm-12 publication-entry">
+    <!-- Venue and year; an arXiv paper shows Preprint until it has a DOI -->
+    {% assign venue_label = entry.abbr %}
+    {% if entry.arxiv and entry.doi == blank %}
+      {% assign venue_label = 'Preprint' %}
+    {% endif %}
+    <div class="publication-venue">
+      {{ venue_label }}
+      {% if entry.presentation != blank %}
+        <span class="publication-note">{{ entry.presentation | strip }}</span>
+      {% endif %}
+    </div>
     <div class="publication-heading">
       <!-- Title -->
       <div class="title">{{ entry.title }}</div>
-      {% if entry.doi or entry.arxiv or entry.bibtex_show %}
+      {% if entry.doi or entry.arxiv or entry.website or entry.bibtex_show %}
         <div class="title-links">
           {% if entry.doi %}
-            <a href="https://doi.org/{{ entry.doi }}" class="btn z-depth-0" role="button">Paper</a>
+            <a href="https://doi.org/{{ entry.doi }}" class="btn z-depth-0" role="button"><i class="fas fa-file-lines" aria-hidden="true"></i>Paper</a>
           {% endif %}
           {% if entry.arxiv %}
-            <a href="https://arxiv.org/abs/{{ entry.arxiv }}" class="btn z-depth-0" role="button">arXiv</a>
+            <a href="https://arxiv.org/abs/{{ entry.arxiv }}" class="btn z-depth-0" role="button"><i class="ai ai-arxiv" aria-hidden="true"></i>arXiv</a>
+          {% endif %}
+          {% if entry.website %}
+            <a href="{{ entry.website }}" class="btn z-depth-0" role="button"><i class="fas fa-globe" aria-hidden="true"></i>Project</a>
           {% endif %}
           {% if entry.bibtex_show %}
             <a class="bibtex btn z-depth-0" role="button">BIB</a>
@@ -125,7 +139,9 @@
     {% if entry.type == 'article' %}
       {% capture entrytype %}<em>{{ entry.journal }}</em>{% endcapture %}
     {% elsif proceedings contains entry.type %}
-      {% capture entrytype %}<em>In {{ entry.booktitle }}</em>{% endcapture %}
+      {% comment %} The venue label already shows "(2026 IV)", so leave it out here; the BibTeX keeps it. {% endcomment %}
+      {% assign venue_suffix = entry.abbr | prepend: ' (' | append: ')' %}
+      {% capture entrytype %}<em>In {{ entry.booktitle | remove: venue_suffix }}</em>{% endcapture %}
     {% elsif thesis contains entry.type %}
       {% capture entrytype %}<em>{{ entry.school }}</em>{% endcapture %}
     {% else %}
@@ -153,9 +169,6 @@
     {% capture periodical %}{{ entrytype }}{% if entrytype_text != "" and entryyear != "" %}, {% endif %}{{ entrymonth }}{{ entryyear }}{% endcapture %}
     <div class="periodical">
       {{ periodical | strip }}
-      {% if entry.presentation != blank %}
-        <span class="publication-note"> · {{ entry.presentation | strip }}</span>
-      {% endif %}
     </div>
 
     <!-- Links/Buttons -->
@@ -216,9 +229,6 @@
         {% else %}
           <a href="{{ entry.slides | prepend: '/assets/pdf/' | relative_url }}" class="btn btn-sm z-depth-0" role="button">Slides</a>
         {% endif %}
-      {% endif %}
-      {% if entry.website %}
-        <a href="{{ entry.website }}" class="btn btn-sm z-depth-0" role="button">Website</a>
       {% endif %}
     </div>
     {% if site.enable_publication_badges %}

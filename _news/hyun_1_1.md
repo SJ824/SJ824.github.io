@@ -1,6 +1,6 @@
 ---
 layout: post
-title: 🎉 Passed the first round of the competition - 2025 Hyundai Motor Group's Autonomous Driving Challenge
+title: 🎉 Passed the first round of the 2025 Hyundai Motor Group Autonomous Driving Challenge
 highlights: ["Passed the first round"]
 date: 2024-10-14
 inline: false
@@ -8,7 +8,6 @@ related_posts: false
 ---
 
 <div style="margin-bottom: 30px;">
-    <h3>🎉 Passed the first round of the competition</h3>
     <ul>
         <li><strong>Competition:</strong> 2025 Hyundai Motor Group's Autonomous Driving Challenge</li>
         <li><strong>Team Name:</strong> FAST (UNIST)</li>

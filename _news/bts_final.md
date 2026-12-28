@@ -1,19 +1,21 @@
 ---
 layout: post
-title: 🎉 Grand Prize - Brain To Society, U-Challenge Festival (1 / 96 teams)
-highlights: ["Grand Prize", "1 / 96 teams"]
+title: 🎉 Grand Prize at Brain To Society, U-Challenge Festival (1st of 96 teams)
+highlights: ["Grand Prize", "1st of 96 teams"]
 date: 2025-12-05
 inline: false
 related_posts: false
 ---
 
 <div style="margin-bottom: 30px;">
-    <h3>🎉 Grand Prize - Brain To Society, U-Challenge Festival !!</h3>
     <ul>
         <li><strong>Position:</strong> Team Leader</li>
         <li><strong>Project:</strong> Sensor-driven Hierarchical Information Fusion Transformer for BEV-based Maneuvering in Dense Multi-lane Environments</li>
-        <li><strong>Media Coverage 1:</strong> <a href="https://www.kyosu.net/news/articleView.html?idxno=151545" target="_blank">Click to Link</a></li>
-        <li><strong>Media Coverage 2:</strong> <a href="https://www.veritas-a.com/news/articleView.html?idxno=587840" target="_blank">Click to Link</a></li>
+        <li class="media-links">
+            <strong>Media coverage:</strong>
+            <a href="https://www.kyosu.net/news/articleView.html?idxno=151545" target="_blank" title="Kyosu" aria-label="News 1: Kyosu"><i class="fas fa-newspaper" aria-hidden="true"></i>News 1</a>
+            <a href="https://www.veritas-a.com/news/articleView.html?idxno=587840" target="_blank" title="Veritas-a" aria-label="News 2: Veritas-a"><i class="fas fa-newspaper" aria-hidden="true"></i>News 2</a>
+        </li>
     </ul>
 </div>
 

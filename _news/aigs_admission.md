@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-**Graduate School of Artificial Intelligence** Admission
+Admitted to the **Graduate School of Artificial Intelligence** at UNIST

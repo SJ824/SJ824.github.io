@@ -20,6 +20,7 @@
   prize: "$22,000"
   privilege: Autonomous driving field trip
   organization: Hyundai Motor Group
+  organization_url: https://www.hyundaimotorgroup.com/en/main/mainRecommend
   context: Team FAST (UNIST)
   description: Developed and implemented robust End-to-End autonomous driving algorithms to win 1st place in the competition.
   project_details:
@@ -72,6 +73,7 @@
   title: Hyundai Motor Group's Autonomous Driving Challenge
   prize: "$3,600"
   organization: Hyundai Motor Group
+  organization_url: https://www.hyundaimotorgroup.com/en/main/mainRecommend
   context: Team FAST (UNIST) · Round 1 main round
   links:
     - label: Hyundai Motor Group

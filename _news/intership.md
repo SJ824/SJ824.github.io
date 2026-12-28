@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Starting **AI Innovation Park Internship**, Research title : Development of a time-series-based AI model for power prediction
+Started an internship at **AI Innovation Park**, developing a time-series AI model for power prediction

@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-🎉 **Undergraduate Research Award (Top 5 / All graduation students)**, Research Title : Autonomous Driving Waypoint-generation based on Vehicle Kinematics.
+🎉 **Undergraduate Research Award** (top 5 of all graduating students) for autonomous driving waypoint generation

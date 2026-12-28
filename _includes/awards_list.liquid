@@ -59,7 +59,15 @@
             {% if award.organization or award.context %}
               <p class="award-meta">
                 {% if award.organization %}
-                  <span>{{ award.organization }}</span>
+                  <span>
+                    {%- if award.organization_url -%}
+                      <a class="intro-link" href="{{ award.organization_url }}" target="_blank" rel="noopener noreferrer">
+                        {{- award.organization -}}
+                      </a>
+                    {%- else -%}
+                      {{ award.organization }}
+                    {%- endif -%}
+                  </span>
                 {% endif %}
                 {% if award.context %}
                   <span>{{ award.context }}</span>

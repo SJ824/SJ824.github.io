@@ -28,7 +28,7 @@
               hidden
             {% endif %}
           >
-            <th scope="row" style="width: 20%">{{ item.date | date: '%b %d, %Y' }}</th>
+            <th scope="row">{{ item.date | date: '%b %d, %Y' }}</th>
             <td>
               {% if item.inline %}
                 {{ item.content | remove: '<p>' | remove: '</p>' | emojify }}
@@ -58,13 +58,13 @@
         type="button"
         class="news-toggle"
         data-news-toggle
-        data-more-label="More information"
+        data-more-label="Show more"
         data-less-label="Show less"
         aria-expanded="false"
         aria-controls="news-list"
         hidden
       >
-        <span data-news-toggle-label>More information</span>
+        <span data-news-toggle-label>Show more</span>
         <span class="news-toggle-icon" aria-hidden="true"></span>
       </button>
       <noscript>
