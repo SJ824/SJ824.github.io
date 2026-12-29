@@ -101,6 +101,11 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/2026-ai-technology-open-workshop/";
+            },},{id: "news-first-prize-at-brain-to-society-u-challenge-festival-2nd-of-80-teams",
+          title: '🎉 First Prize at Brain To Society, U-Challenge Festival (2nd of 80 teams)...',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/2026_bts_final/";
             },},{
         id: 'social-cv',
         title: 'CV',
