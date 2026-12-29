@@ -1,5 +1,16 @@
 - year: 2026
   distinction: First Prize
+  title: Brain To Society, U-Challenge Festival
+  prize: "$1,200"
+  organization: UNIST
+  context: Team leader · 2nd out of 80 teams
+  project: Capacity-Controlled Enforcement of Sparse Traffic-Light Cues for Rule-Conformant End-to-End Driving
+  links:
+    - label: News and photos
+      url: /news/2026_bts_final/
+
+- year: 2026
+  distinction: First Prize
   title: AI Technology Open Workshop
   organization: UNIST
   context: AI Top Conference Poster Session
